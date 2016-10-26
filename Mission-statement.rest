@@ -2,7 +2,6 @@
 |Mission Statement        |
 +=======+==========+======+
 +-------+----------+------+
-
 | cell  | column spanning |
 + spans +----------+------+
 | rows  | normal   | cell |
