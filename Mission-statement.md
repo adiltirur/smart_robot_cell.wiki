@@ -1,4 +1,3 @@
-+-------+----------+------+
 | Table Headings   | Here |
 +-------+----------+------+
 | Sub   | Headings | Too  |
@@ -11,4 +10,3 @@
 | line  | * formatted     |
 | cells | * paragraphs    |
 | too   |                 |
-+-------+-----------------+
