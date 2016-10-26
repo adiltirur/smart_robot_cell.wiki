@@ -1,5 +1,5 @@
 |Mission Statement |           |
 | ------------- |:-------------:|
-| col 3 is      | right-aligned |
-| col 2 is      |    centered   | 
+|Product Description      | A smart, flexible Robot WorkCell.|
+| Key Business Goals      | * Highly productive robot cell. | 
 | zebra stripes |    are neat   | 
