@@ -1,5 +1,7 @@
-| Product Description         | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Product Description         | Are           | 
+| ------------- |:-------------:| 
+| Key Business Goals     | A smart, flexible Robot WorkCell. |
+| Primary Market      |*Highly productive robot cell.      |  
+| Secondary Market | are neat      |   
+|Assumptions and constraints|
+|Stakeholders |
