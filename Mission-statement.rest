@@ -1,7 +1,8 @@
 +-------+----------+------+
-| Mission Statement       |
+|Mission Statement        |
++-------+----------+------+
 +=======+==========+======+
-| Product Description  | A smart, flexible Robot WorkCell. |
+| cell  | column spanning |
 + spans +----------+------+
 | rows  | normal   | cell |
 +-------+----------+------+
