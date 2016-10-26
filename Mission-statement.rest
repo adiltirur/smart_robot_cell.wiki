@@ -1,9 +1,7 @@
 +-------+----------+------+
 | Mission Statement       |
-+-------+----------+------+
-| Sub   | Headings | Too  |
 +=======+==========+======+
-| cell  | column spanning |
+| Product Description  | A smart, flexible Robot WorkCell. |
 + spans +----------+------+
 | rows  | normal   | cell |
 +-------+----------+------+
