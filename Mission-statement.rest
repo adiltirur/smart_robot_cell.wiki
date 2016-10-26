@@ -1,5 +1,5 @@
 +-------+----------+------+
-| Table Headings   | Here |
+| Mission Statement       |
 +-------+----------+------+
 | Sub   | Headings | Too  |
 +=======+==========+======+
