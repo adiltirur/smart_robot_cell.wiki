@@ -71,6 +71,15 @@ Weight of the robot: **380 kg**
 |Max reach in Z|mm|800|
 
 
+##Conveyor Belt
 
-
-
+###Motor Specification
+####Rexroth-MSK030B-0900-NN-M1-UGO-NNNN
+|Parameters|Units|Value|
+|----|----|----|
+|Maximum­ speed|rpm|9000|
+|Standstill torque|Nm|0.4|
+|Maximum­torque|Nm|1.8|
+|Standstill current|A|1.5|
+|Maximum current|A|6.8|
+|Moment­of inertia|J|0.000013|
