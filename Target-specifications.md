@@ -14,8 +14,7 @@
 ###Number of axes
 Robot manipulator: 6
 External devices: 6
-###Integrated signal supply 23 poles, 50 V DC 
-   10 poles, 250 V AC
+###Integrated signal supply 23 poles, 50 V DC 10 poles, 250 V AC
 
 ###Integrated air supply: **Max. 8 bar pressure**
 
@@ -38,9 +37,38 @@ Weight of the robot: **380 kg**
 * Relative humidity: Max 95% 
 * Noise level: Max 70 dB
 
+##Delta
 
 
-
+|Functions|Units|Value|
+|----|----|----|
+|Torque|Nm|3.54|
+|Upper Link Length|m|0.425|
+|Lower Link Length|m|0.6|
+|Base Triangle Side|mm|500|
+|Inner arm mass|kg|0.354|
+|Inner mass moment of Inertia|kg m|0.06|
+|Outer arm mass|kg|0.2|
+|Link mass|kg|0.3|
+|TCP mass|kg|0.25|
+|TCP Displacement|m|0.08|
+|Motor axis min position|degree|-100|
+|Motor axis max position|degree|200|
+|Motor scan Time|ms|2|
+|Motor reference Velocity|deg/s|2700|
+|Motor maximum Velocity|deg/s|2500|
+|Motor max acceleration|deg/s^2|15000|
+|Motor min acceleration|deg/s^2|15000|
+|Motor kin. Acceleration|deg/s^2|15750|
+|Motor kin. Deceleration|deg/s^2|15750|
+|Motor kin. Jerk|deg/ s^3|381634|
+|Homing Velocity (PLC CAM)|deg/s|30|
+|Homing Velocity (PLC CAM Off)|deg/s|30|
+|Manual JOG Velocity (fast)|deg/s|1500|
+|Workspace volume|mm^3|500x500x150|
+|Max reach in X|mm|750|
+|Max reach in Y|mm|750|
+|Max reach in Z|mm|800|
 
 
 
