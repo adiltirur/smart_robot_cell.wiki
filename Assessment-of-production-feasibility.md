@@ -6,13 +6,13 @@ The use of robotics in assembly operations has become a strong part of our manuf
 
 Considerations while determining the production feasibility of a robot cell:
 
-1.Robotic Operational Characteristics 
+1.Robotic Operational Characteristics:
 The robot workspace  and limits of joints movements must be considered in a early stages of machine layout. 
 
-2.Material Flow between Machines 
+2.Material Flow between Machines: 
 The material flow between machines affects the sequence of travel of the robot between all machines work sites.
 
-3.Cycle Time 
+3.Cycle Time: 
 It is required to find the optimum layout of machines and the feasible robot configuration, such that the total cycle time of the robot between all work sites is minimized.
 
 ## Methodology followed in industries
