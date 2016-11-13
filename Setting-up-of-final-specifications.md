@@ -39,7 +39,12 @@ Width  = 0.7 meters
 |Moment­of inertia|J|0.000013|
 
 ## ABB ROBOT
+### Model
 ABB IRB 1410
 
 ![1410 reachability](https://cloud.githubusercontent.com/assets/23011162/19916467/2a80957e-a0e0-11e6-9b26-71d3f4178720.jpg)
+
+### End Effector
+
+A multi purpose end effector which will have an electromagnet as a mechanism for pick and place and which will be able to do drilling operations.So this can be called as a modular end effector, which will be basically having a triangular plate and at the each corners of the triangle there will be a mechanism.So for the purpose of this project we will be using any two corners out of four, one will be a electromagnet and the other will be the drilling end effector
 
