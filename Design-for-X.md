@@ -119,7 +119,7 @@ costly materials.
 there should never be a need for a manufacturer to redraw or remodel your designs. Because
 SolidWorks CAD software is integrated with leading manufacturing systems, you can eliminate
 data translations, file conversions, or model redraws.
-###Accelerating time-to-market
+### Accelerating time-to-market
 *Ensure manufacturable designs. Making sure that a product is manufacturable requires the use
 of DFM tools to evaluate whether it can be madecost-effectively in the specified shape and
 material. With SolidWorks software DFM tools, you can assess materials and geometries, so you
@@ -140,7 +140,7 @@ Composer software can also help you configure assembly operations, make animated
 instructions, and create product documentation.
 * Facilitate late-cycle changes. How your manufacturing organization handles late-cycle design
 changes and ECOs is also a factor in reducing time-to-market.
-###Reducing returns and warranty costs
+### Reducing returns and warranty costs
 * Enhance product quality. There are two facets to quality in terms of manufacturing. One has
 to do with manufacturability. The other involves performance. With SolidWorks software DFM
 tools, you can address manufacturing problems prior to production. SolidWorks software gives
