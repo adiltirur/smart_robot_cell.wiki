@@ -46,5 +46,11 @@ ABB IRB 1410
 
 ### End Effector
 
-A multi purpose end effector which will have an electromagnet as a mechanism for pick and place and which will be able to do drilling operations.So this can be called as a modular end effector, which will be basically having a triangular plate and at the each corners of the triangle there will be a mechanism.So for the purpose of this project we will be using any two corners out of four, one will be a electromagnet and the other will be the drilling end effector
+A multi purpose end effector which will have an electromagnet as a mechanism for pick and place and which will be able to do drilling operations.So this can be called as a modular end effector, which will be basically having a triangular plate and at the each corners of the triangle there will be a mechanism.So for the purpose of this project we will be using any two corners out of four, one will be a electromagnet and the other will be the drilling end effector.
 
+## Inspection Unit/Cell
+* Sharp IR Distance Measuring Sensor unit 10 to 80 cm - GP2Y0A21YK0F.
+* Microsoft Life Cam 3000.
+* METAL GEAR STANDARD SERVO Stall Torque (6.0V): 16kg/cm(Optional).
+* TensorFlow based deep learning for component identification(optional).
+* G-code Parser for identification of hole diameters and the component dimensions.
