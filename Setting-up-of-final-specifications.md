@@ -37,3 +37,6 @@ Width  = 0.7 meters
 |Standstill current|A|1.5|
 |Maximum current|A|6.8|
 |Moment­of inertia|J|0.000013|
+
+## ABB ROBOT
+ABB IRB 1410
