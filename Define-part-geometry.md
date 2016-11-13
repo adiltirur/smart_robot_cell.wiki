@@ -34,15 +34,15 @@ standards:
 
 #### ASME Standards
 
-*ASME Y14.41-2003 Digital Product Definition Data Practices
-*ASME Y14.5 Dimensioning and Tolerancing
-*ASME Y14.5M-1994 Dimensioning and Tolerancing
-*ASME Y14.5.1M-1994 Mathematical Definition of Dimensioning & Tolerancing Principles
-*ISO/TC 213 Dimensional and Geometrical Product Specification and Verification
+* ASME Y14.41-2003 Digital Product Definition Data Practices
+* ASME Y14.5 Dimensioning and Tolerancing
+* ASME Y14.5M-1994 Dimensioning and Tolerancing
+* ASME Y14.5.1M-1994 Mathematical Definition of Dimensioning & Tolerancing Principles
+* ISO/TC 213 Dimensional and Geometrical Product Specification and Verification
 
 #### Fundamental GPS Standards
 
-*ISO 8015 Concepts, principles and rules
+* ISO 8015 Concepts, principles and rules
 
 #### Global GPS Standards
 
@@ -51,13 +51,13 @@ standards:
 * ISO 1101 Geometrical tolerancing Tolerances of form, orientation, location and run-out
 * ISO 1119 Series of conical tapers and taper angles
 * ISO 2692 Geometrical tolerancing – Maximum material requirement (MMR), least material requirement (LMR) and reciprocity requirement (RPR)
-*ISO 3040 Dimensioning and tolerancing – Cones
-*ISO 5458 Geometrical tolerancing – Positional tolerancing
-*ISO 5459 Geometrical tolerancing – Datums and datum systems
-*ISO 10578 Tolerancing of orientation and location – Projected tolerance zone
-*ISO 10579 Dimensioning and tolerancing – Non-rigid parts
-*ISO 14406 Extraction
-*ISO 22432 Features utilized in specification and verification
+* ISO 3040 Dimensioning and tolerancing – Cones
+* ISO 5458 Geometrical tolerancing – Positional tolerancing
+* ISO 5459 Geometrical tolerancing – Datums and datum systems
+* ISO 10578 Tolerancing of orientation and location – Projected tolerance zone
+* ISO 10579 Dimensioning and tolerancing – Non-rigid parts
+* ISO 14406 Extraction
+* ISO 22432 Features utilized in specification and verification
 
 #### General GPS Standards
 
