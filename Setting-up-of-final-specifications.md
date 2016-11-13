@@ -1,0 +1,39 @@
+##Delta
+
+|Functions|Units|Value|
+|----|----|----|
+|Torque|Nm|3.54|
+|Upper Link Length|m|0.425|
+|Lower Link Length|m|0.6|
+|Base Triangle Side|mm|500|
+|Inner arm mass|kg|0.354|
+|Inner mass moment of Inertia|kg m|0.06|
+|Outer arm mass|kg|0.2|
+|Link mass|kg|0.3|
+|TCP mass|kg|0.25|
+|TCP Displacement|m|0.08|
+|Motor axis min position|degree|-100|
+|Motor axis max position|degree|200|
+|Motor scan Time|ms|2|
+|Motor reference Velocity|deg/s|2700|
+|Motor maximum Velocity|deg/s|2500|
+|Workspace volume|mm^3|500x500x150|
+|Max reach in X|mm|750|
+|Max reach in Y|mm|750|
+|Max reach in Z|mm|800|
+
+
+##Conveyor Belt
+###Belt Specifications
+Length = 2.5 meters
+Width  = 0.7 meters
+###Motor Specification
+####Rexroth-MSK030B-0900-NN-M1-UGO-NNNN
+|Parameters|Units|Value|
+|----|----|----|
+|Maximum­ speed|rpm|9000|
+|Standstill torque|Nm|0.4|
+|Maximum­torque|Nm|1.8|
+|Standstill current|A|1.5|
+|Maximum current|A|6.8|
+|Moment­of inertia|J|0.000013|
