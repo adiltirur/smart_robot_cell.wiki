@@ -20,10 +20,9 @@ companies. Within each of those organizations there are several standards that a
 the topic of GD&T. Furthermore, each standard is periodically revised, with each version of the
 standard identified by the year of its acceptance. GD&T Advisor v1.2 is based on the following
 standards:
-* ASME Y14.5M-1994 Dimensioning and Tolerancing: Defines the usage and meaning of
-geometric tolerances and related topics.
-* ASME Y14.41-2003 Digital Product Definition Data Practices: Defines the rules for
-displaying of annotations on the design model
+
+* ASME Y14.5M-1994 Dimensioning and Tolerancing: Defines the usage and meaning of geometric tolerances and related topics.
+* ASME Y14.41-2003 Digital Product Definition Data Practices: Defines the rules for displaying of annotations on the design model
 ### Known Standards for Documentation
 #### ISO Standards
 * ISO/TC 10 Technical product documentation
@@ -67,7 +66,7 @@ displaying of annotations on the design model
 * ISO 11562 Metrological characteristics of phase correct filters
 * ISO 12085 Surface texture: Profile method – Motif parameters
 * ISO 13565 Profile method; Surfaces having stratified functional properties
-###GD&T Standards for data exchange and integration
+### GD&T Standards for data exchange and integration
 * ISO 10303 Product data representation and exchange
 * ISO 10303-47 Integrated generic resource: Shape variation tolerances
 * ISO/TS 10303-1130 Application module: Derived shape element
