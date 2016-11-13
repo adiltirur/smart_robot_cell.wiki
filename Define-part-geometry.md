@@ -58,7 +58,9 @@ standards:
 *ISO 10579 Dimensioning and tolerancing – Non-rigid parts
 *ISO 14406 Extraction
 *ISO 22432 Features utilized in specification and verification
+
 #### General GPS Standards
+
 * ISO 1302 Indication of surface texture in technical product documentation
 * ISO 3274 Surface texture: Nominal characteristics of contact instruments
 * ISO 4287 Surface texture: Terms, definitions and surface texture parameters
@@ -72,7 +74,9 @@ standards:
 * ISO 11562 Metrological characteristics of phase correct filters
 * ISO 12085 Surface texture: Profile method – Motif parameters
 * ISO 13565 Profile method; Surfaces having stratified functional properties
+
 ### GD&T Standards for data exchange and integration
+
 * ISO 10303 Product data representation and exchange
 * ISO 10303-47 Integrated generic resource: Shape variation tolerances
 * ISO/TS 10303-1130 Application module: Derived shape element
