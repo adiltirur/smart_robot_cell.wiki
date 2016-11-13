@@ -31,16 +31,22 @@ standards:
 * ISO 13715 Technical drawings – Edges of undefined shape – Vocabulary and indications
 * ISO 15786 Simplified representation and dimensioning of holes
 * ISO 16792:2006 Technical product documentation Digital product definition data practices
+
 #### ASME Standards
+
 *ASME Y14.41-2003 Digital Product Definition Data Practices
 *ASME Y14.5 Dimensioning and Tolerancing
 *ASME Y14.5M-1994 Dimensioning and Tolerancing
 *ASME Y14.5.1M-1994 Mathematical Definition of Dimensioning & Tolerancing Principles
 *ISO/TC 213 Dimensional and Geometrical Product Specification and Verification
+
 #### Fundamental GPS Standards
+
 *ISO 8015 Concepts, principles and rules
+
 #### Global GPS Standards
-** ISO 14660-1 Geometrical features
+
+* ISO 14660-1 Geometrical features
 * ISO/TS 17 Orientation and location
 * ISO 1101 Geometrical tolerancing Tolerances of form, orientation, location and run-out
 * ISO 1119 Series of conical tapers and taper angles
