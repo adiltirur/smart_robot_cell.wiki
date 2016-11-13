@@ -40,3 +40,6 @@ Width  = 0.7 meters
 
 ## ABB ROBOT
 ABB IRB 1410
+
+![1410 reachability](https://cloud.githubusercontent.com/assets/23011162/19916467/2a80957e-a0e0-11e6-9b26-71d3f4178720.jpg)
+
