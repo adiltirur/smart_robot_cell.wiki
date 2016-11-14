@@ -1,6 +1,6 @@
 ##Feasibility of  product concepts:
 	 
-This project involves high speed delta robot for arranging components on the moving conveyor belt. Many other components like motors ,pumps,gear systems are also involved, cameras and serial robots are used for inspection and part assembly . As this assembly cell has its applications in computer electronics,medical and household and many more fields,it is necessary to analyse the feasibility of the product.
+This project utilises a high speed delta robot for arranging components on the moving conveyor belt. Many other components like motors ,pumps,gear systems are also involved, cameras and serial robots are used for inspection and part assembly . As this assembly cell has its applications in computer electronics,medical and household and many more fields,it is necessary to analyse the feasibility of the product.
  
 ###Concept 1:
          
