@@ -12,5 +12,11 @@ This project utilises a high speed delta robot for arranging components on the m
 ###Concept 3:
 ![process flow for robot cell 6](https://cloud.githubusercontent.com/assets/23011162/20273423/3992c2e0-aab7-11e6-9a65-2d8d2a509e01.png)
 
-          	 
+
+##Selected Concept
+
+![process flow for robot cell 6](https://cloud.githubusercontent.com/assets/23011162/20273423/3992c2e0-aab7-11e6-9a65-2d8d2a509e01.png)
+
+
+
              
