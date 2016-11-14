@@ -35,7 +35,7 @@ This project utilises a high speed delta robot for arranging components on the m
 |Maintenance|1|3|2|
 |Recycling|2|1|1|
 | Cost|1|2|1|
-|Total|19|22|26|
+|Total|19|22|25|
 
 
          
