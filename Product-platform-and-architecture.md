@@ -1,1 +1,1 @@
-![Product Architecture](![architecture 1](https://cloud.githubusercontent.com/assets/22635624/20308382/a1d03772-ab69-11e6-835d-09dadea5d6f9.jpg))
+![](![architecture 1](https://cloud.githubusercontent.com/assets/22635624/20308382/a1d03772-ab69-11e6-835d-09dadea5d6f9.jpg))
