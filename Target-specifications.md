@@ -20,11 +20,11 @@ External devices: 6
 
 ### Memory/Instructions
 Program memory 1-5 Mb, 3,000-12,000 instructions
-Storage memory 0.5-5 Mb, 3,000-35,000 instructions 
+Storage memory 0.5-5 Mb, 3,000-35,000 instructions
 3.5” diskette drive 1.44 Mb, 15,000 instructions
 
-###Electrical Connections 
-Supply voltage 200–600 V, 50/60 Hz 
+###Electrical Connections
+Supply voltage 200–600 V, 50/60 Hz
 Rated power, supply transformer 4 kVA/7.8 kVA with external axes
 
 ### Physical Dimensions
@@ -34,7 +34,7 @@ Weight of the robot: **380 kg**
 
 ### Environment
 * Ambient temperature for robot operation: 5 to 45 ℃
-* Relative humidity: Max 95% 
+* Relative humidity: Max 95%
 * Noise level: Max 70 dB
 
 ### Workspace
@@ -56,6 +56,9 @@ Weight of the robot: **380 kg**
 |Link mass|kg|0.3|
 |TCP mass|kg|0.25|
 |TCP Displacement|m|0.08|
+
+|Functions|Units|Value|
+|----|----|----|
 |Motor axis min position|degree|-100|
 |Motor axis max position|degree|200|
 |Motor scan Time|ms|2|
@@ -74,7 +77,8 @@ Weight of the robot: **380 kg**
 |Max reach in Y|mm|750|
 |Max reach in Z|mm|800|
 
-### Delta Workspace 
+<div class="page-break"></div><br>
+### Delta Workspace
 ![delta_workspace](https://cloud.githubusercontent.com/assets/23011162/20630941/1d037f56-b35a-11e6-99a9-eeb3b491690e.png)
 
 ## Conveyor Belt
