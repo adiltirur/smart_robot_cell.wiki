@@ -83,7 +83,9 @@ materials information that will help you choose alternative, less costly materia
 environment, there should never be a need for a manufacturer to redraw a design. Usage of a
 software which is integrated with leading manufacturing systems, you can eliminate data
 translations, file conversions, or model redraws.
+
 ##The functions that are accessed in the DFM Testing
+
 * Check to make sure your hole, tool, corner radius, and tolerance setting correct.
 * Use Hole Wizard holes, Smart Hole Series, and Smart Components to ensure standardization of holes based on manufacturing requirements.
 * Leverage Library features to standardize the modeling of typically machined features, such as milled pockets, tabs, oil passages, etc. —this will improve standardization for manufacturability.
@@ -94,7 +96,9 @@ thickness ratio, hole to part edge distance ratio, etc.
 * Easily create flat patterns, as well as compensate for stretching due to bends.
 * Automatically generate cut lists for welded structural frame members.
 ## Why Design for Manufacturability?
+
 ### Increase Profitability
+
 * Cut or control manufacturing costs, SolidWorks CAD software is integrated with leading
 manufacturing systems, such as CAM, mold analysis, and mechatronics software. This
 integration gives you seamless access to SolidWorks software DFM tools, including
