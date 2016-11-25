@@ -86,3 +86,22 @@ standards:
 * ISO/TS 10303-1666 Application module: Extended geometric tolerance
 * ISO 10303-203 App. protocol: Config. Controlled 3D design of mech. parts assemblies
 * ISO 10303-210 Application protocol: Electronic assembly, interconnection & packaging 
+
+## Drawings
+
+![clamp](https://cloud.githubusercontent.com/assets/23011162/20627898/0c7139e6-b349-11e6-94cc-9ff1931795c1.png)
+
+
+![frame](https://cloud.githubusercontent.com/assets/23011162/20627904/14994672-b349-11e6-9e5a-ca41835c8451.png)
+
+![inter-link](https://cloud.githubusercontent.com/assets/23011162/20627910/1cde3e8c-b349-11e6-9aa6-c647ae9b9c25.png)
+
+![link1_1](https://cloud.githubusercontent.com/assets/23011162/20627929/26dcec1c-b349-11e6-9c9f-3db92f7c4b7c.png)
+
+![link1_2](https://cloud.githubusercontent.com/assets/23011162/20627933/2d830a9c-b349-11e6-91c6-c0d4d20a63e4.png)
+
+![coupler](https://cloud.githubusercontent.com/assets/23011162/20629129/e0f31ca6-b34f-11e6-8c8e-8e8f2e9ac41a.png)
+
+![bosch_clamp](https://cloud.githubusercontent.com/assets/23011162/20629337/fe96e46c-b350-11e6-926f-f871fd90669f.png)
+
+![take_up_bearing](https://cloud.githubusercontent.com/assets/23011162/20629568/4922d346-b352-11e6-812b-fe8113d5a534.png)
