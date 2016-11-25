@@ -45,6 +45,7 @@
 4. [Begin procurement of tooling](Begin-procurement-of-tooling)
 4. [Approved embodiment design](Approved-embodiment-design)
 4. [Kinematics](Kinematics)
-4. [Drive-Parameters](Drive-Parameters)
+4. [Drive Parameters](Drive-Parameters)
+4. [Motion Control Architectures](Motion-Control-Architectures)
 
 ### [Bill of Materials](Bill-of-Materials)
