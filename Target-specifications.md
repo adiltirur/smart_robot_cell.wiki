@@ -1,24 +1,24 @@
-##ABB
-###Technical Specifications
+## ABB
+### Technical Specifications
 * Handling capacity: **5-7 kg**
 * Reach: **1.8 m**
 * Load offset: **92/85 mm**
 * Robot version: **foundry**
 
-###Supplementary load
+### Supplementary load
 #### Upper arm
 * wrist end: **1 kg**
 * Rear end: **10 kg**
 * Base unit: **35 kg**
 
-###Number of axes
+### Number of axes
 Robot manipulator: 6
 External devices: 6
-###Integrated signal supply 23 poles, 50 V DC 10 poles, 250 V AC
+### Integrated signal supply 23 poles, 50 V DC 10 poles, 250 V AC
 
-###Integrated air supply: **Max. 8 bar pressure**
+### Integrated air supply: **Max. 8 bar pressure**
 
-###Memory/Instructions
+### Memory/Instructions
 Program memory 1-5 Mb, 3,000-12,000 instructions
 Storage memory 0.5-5 Mb, 3,000-35,000 instructions 
 3.5” diskette drive 1.44 Mb, 15,000 instructions
@@ -27,17 +27,21 @@ Storage memory 0.5-5 Mb, 3,000-35,000 instructions
 Supply voltage 200–600 V, 50/60 Hz 
 Rated power, supply transformer 4 kVA/7.8 kVA with external axes
 
-###Physical Dimensions
+### Physical Dimensions
 Total height: **1731 mm**
 Manipulator bases: **723 x 600 mm**
 Weight of the robot: **380 kg**
 
-###Environment
+### Environment
 * Ambient temperature for robot operation: 5 to 45 ℃
 * Relative humidity: Max 95% 
 * Noise level: Max 70 dB
 
-##Delta
+### Workspace
+![1410 reachability](https://cloud.githubusercontent.com/assets/23011162/19916467/2a80957e-a0e0-11e6-9b26-71d3f4178720.jpg)
+
+
+## Delta
 
 
 |Functions|Units|Value|
@@ -70,11 +74,12 @@ Weight of the robot: **380 kg**
 |Max reach in Y|mm|750|
 |Max reach in Z|mm|800|
 
+### Delta Workspace 
 
-##Conveyor Belt
+## Conveyor Belt
 
-###Motor Specification
-####Rexroth-MSK030B-0900-NN-M1-UGO-NNNN
+### Motor Specification
+#### Rexroth-MSK030B-0900-NN-M1-UGO-NNNN
 |Parameters|Units|Value|
 |----|----|----|
 |Maximum­ speed|rpm|9000|
