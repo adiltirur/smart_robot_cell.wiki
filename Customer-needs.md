@@ -47,6 +47,6 @@
 |39|kinematics|Movement of conveyor belt continuously|D|F|4|
 |40| |Synchronous movement of conveyor system and the robots|D|F|4|
 |41| |Actuator max and min velocity|D|F|3|
-|41| |Actuator max and min position|D|F|3|
-|42| |Actuator jerk|D|F|3|
-|43| |Detection of the object by the robot|D|F|3|
+|42| |Actuator max and min position|D|F|3|
+|43| |Actuator jerk|D|F|3|
+|44| |Detection of the object by the robot|D|F|3|
