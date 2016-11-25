@@ -105,3 +105,6 @@ standards:
 ![bosch_clamp](https://cloud.githubusercontent.com/assets/23011162/20629337/fe96e46c-b350-11e6-926f-f871fd90669f.png)
 
 ![take_up_bearing](https://cloud.githubusercontent.com/assets/23011162/20629568/4922d346-b352-11e6-812b-fe8113d5a534.png)
+
+![roller](https://cloud.githubusercontent.com/assets/23011162/20630665/6517521a-b358-11e6-9e7a-06d13a2fb0e0.png)
+
