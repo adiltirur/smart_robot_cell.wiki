@@ -108,3 +108,4 @@ standards:
 
 ![roller](https://cloud.githubusercontent.com/assets/23011162/20630665/6517521a-b358-11e6-9e7a-06d13a2fb0e0.png)
 
+![8939b6b5-661a-4376-9e3a-02ca60a241e6 _k-wash down roller](https://cloud.githubusercontent.com/assets/23011162/20627372/8277b952-b345-11e6-9c71-152170a342df.jpg)
