@@ -1,10 +1,8 @@
-# Marketing Plan
-
 ## Executive summary
 
 The main objective of this project is to design a flexible robotic cell which can be used for a range of industrial applications. The design of the cell mainly consists of a Delta robot, a serial robot(ABB), inspection cell and a control system. Basically this project aims to perform a few basic operations such as sorting, inspection, material removal from the loaded component. Customers looking to perfect their products through grinding, cutting, deburring, sanding, polishing or routing need look no further than robot material removal automation. The overall cost of the project reaches around 1.3-1.35 lakhs. The component wise description is given below.
 
-## Benefits 
+## Benefits
 
 Increased safety by keeping workers away from harmful fumes and dust, and reducing repetitive tasks that often cause carpel tunnel.
 
@@ -30,6 +28,3 @@ Robot material removal can not only improve a company's product, but will also i
 |Microsoft LifeCam|ebay|₹2500|
 |Sharp IR Distance Measuring Sensor unit 10 to 80 cm - GP2Y0A21YK0F|ebay|₹595|
 |Servo motor | Robokits|₹1050|
-
-
-

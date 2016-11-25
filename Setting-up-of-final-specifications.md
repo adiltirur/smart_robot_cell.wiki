@@ -1,4 +1,4 @@
-##Delta
+## Delta
 
 |Functions|Units|Value|
 |----|----|----|
@@ -23,12 +23,12 @@
 |Max reach in Z|mm|800|
 
 
-##Conveyor Belt
-###Belt Specifications
+## Conveyor Belt
+### Belt Specifications
 Length = 2.5 meters
 Width  = 0.7 meters
-###Motor Specification
-####Rexroth-MSK030B-0900-NN-M1-UGO-NNNN
+### Motor Specification
+#### Rexroth-MSK030B-0900-NN-M1-UGO-NNNN
 |Parameters|Units|Value|
 |----|----|----|
 |Maximum­ speed|rpm|9000|

@@ -12,15 +12,21 @@
 |10| |Payload of ABB robot|D|C|3|
 |11|Material|Easily available|D|O|2|
 |12| |Should not buckle under forces|D|O|3|
-|13| |Light weight|D|O|2| 
+|13| |Light weight|D|O|2|
 |14| |Cost effective|D|O|3|
 |15|Safety|Sensors for the identification of human presence within the cell boundary|W|C|2|
 |16| |The product should not harm human|D|C|3|
-|17| |All the parts must  have proper finish|D|C|3| 
+|17| |All the parts must  have proper finish|D|C|3|
 |18| |Proper insulation of the electrical peripherals|D|C|3|
 |19| |There should be an emergency kill switch|D|C|3|
 |20| |Prevent shocks on the product|D|C|3|
 |21|Ergonomics|HMI should be mounted on the frame|D|O|3|
+
+<div class="page-break"></div><br>
+
+
+|Sl.No|Domain|Requirements|D/W|F/O/C|Rating|
+|----|----|----|----|----|----|
 |22| |Proper instructions for robot|D|O|3|
 |23| |Monitor and inspect the equipment|D|O|3|
 |24|Production|Parts must be designed with fabrication feasibilities|D|O|3|

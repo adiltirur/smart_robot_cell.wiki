@@ -1,5 +1,3 @@
-## Assessment of new technologies
-
 ### Approaches to Machine Learning
 
 * Decision tree learning
@@ -22,14 +20,14 @@
 Unsupervised learning: No labels are given to the learning algorithm, leaving it on its own to find structure in its input. Unsupervised learning can be a goal in itself (discovering hidden patterns in data) or a means towards an end (feature learning).
 * **Reinforcement learning**: A computer program interacts with a dynamic environment in which it must perform a certain goal (such as driving a vehicle), without a teacher explicitly telling it whether it has come close to its goal. Another example is learning to play a game by playing against an opponent.
 
-###Robots Used
+### Robots Used
 * Multi-Axes arms
 * Parallel Robot
 * Delta Robot
 
 
-###Software available
-####Programming Languages
+### Software available
+#### Programming Languages
 * Python
 * Rapid
 * R, Lua
@@ -40,7 +38,7 @@ Unsupervised learning: No labels are given to the learning algorithm, leaving it
 * Weka(GUI)
 * CUDA
 * Structured Text/Ladder Logic
-####Simulation & Design Softwares
+#### Simulation & Design Softwares
 * V-rep
 * RoboCad
 * RobotMaster
@@ -54,11 +52,8 @@ Unsupervised learning: No labels are given to the learning algorithm, leaving it
 * WorkCell Simulator
 * Roboguide
 
-####Other technologies/methodologies can be/to be implemented
+#### Other technologies/methodologies can be/to be implemented
 * Flying saw Effect
 * Sense and avoid
 * Machine Learning
 * Distributed Manufacturing
-
-
-

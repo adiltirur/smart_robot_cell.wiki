@@ -1,4 +1,4 @@
-##Design for Manufacturability
+## Design for Manufacturability
 Product design does not occur in a vacuum and has a significant impact on manufacturing. In
 fact, 3D design carries even greater potential for streamlining production processes, especially
 when you take advantage of Design for Manufacturability tools and applications. With these
@@ -18,7 +18,7 @@ applications can help you address production pitfalls by automating and streamli
 manufacturing. Whether you are machining parts, building molds, fabricating sheet metal,
 forging or casting metal components, or assembling pieces and subassemblies, 3D DFM
 capabilities can help you trim time, cut costs, and improve quality.
-##Design for Machining
+## Design for Machining
 Although the advent of CAM software represented a quantum leap in machining productivity,
 you can reap additional efficiency gains by using an integrated 3D design system that provides
 DFM tools. No matter what process you utilize— milling, drilling, punching, laser/water-jet
@@ -84,7 +84,7 @@ environment, there should never be a need for a manufacturer to redraw a design.
 software which is integrated with leading manufacturing systems, you can eliminate data
 translations, file conversions, or model redraws.
 
-##The functions that are accessed in the DFM Testing
+## The functions that are accessed in the DFM Testing
 
 * Check to make sure your hole, tool, corner radius, and tolerance setting correct.
 * Use Hole Wizard holes, Smart Hole Series, and Smart Components to ensure standardization of holes based on manufacturing requirements.
@@ -124,7 +124,7 @@ there should never be a need for a manufacturer to redraw or remodel your design
 SolidWorks CAD software is integrated with leading manufacturing systems, you can eliminate
 data translations, file conversions, or model redraws.
 ### Accelerating time-to-market
-*Ensure manufacturable designs. Making sure that a product is manufacturable requires the use
+* Ensure manufacturable designs. Making sure that a product is manufacturable requires the use
 of DFM tools to evaluate whether it can be madecost-effectively in the specified shape and
 material. With SolidWorks software DFM tools, you can assess materials and geometries, so you
 deliver a problem-free design to production, avoiding unnecessary delays.

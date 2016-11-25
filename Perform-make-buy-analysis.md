@@ -1,5 +1,3 @@
-##Make buy analysis
-
 |Sl.No|Component|Make/Buy|Why|
 |----|----|----|----|
 |1|Delta robot links|Make|Delta robot should have proper workspace for sorting and arranging the components in less time, so accordingly the links has to  be designed and manufactured|
@@ -8,7 +6,3 @@
 |4|Control system|Make|According to requirements we can develop Our own control system|
 |5|PLC|Outsourcing|Complex design and time consuming|
 |6|Vision system|Outsourcing|We want a high precision vision system in order to guide the delta robot and inspection of parts|
-
-
-
-
