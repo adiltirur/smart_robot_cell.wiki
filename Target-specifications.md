@@ -75,6 +75,7 @@ Weight of the robot: **380 kg**
 |Max reach in Z|mm|800|
 
 ### Delta Workspace 
+![delta_workspace](https://cloud.githubusercontent.com/assets/23011162/20630941/1d037f56-b35a-11e6-99a9-eeb3b491690e.png)
 
 ## Conveyor Belt
 
