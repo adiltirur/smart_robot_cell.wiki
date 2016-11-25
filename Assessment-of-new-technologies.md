@@ -25,7 +25,7 @@ Unsupervised learning: No labels are given to the learning algorithm, leaving it
 * Parallel Robot
 * Delta Robot
 
-
+'<div class="page-break"></div><br>
 ### Software available
 #### Programming Languages
 * Python
