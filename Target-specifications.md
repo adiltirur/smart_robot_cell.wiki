@@ -23,7 +23,7 @@ Program memory 1-5 Mb, 3,000-12,000 instructions
 Storage memory 0.5-5 Mb, 3,000-35,000 instructions
 3.5” diskette drive 1.44 Mb, 15,000 instructions
 
-###Electrical Connections
+### Electrical Connections
 Supply voltage 200–600 V, 50/60 Hz
 Rated power, supply transformer 4 kVA/7.8 kVA with external axes
 
