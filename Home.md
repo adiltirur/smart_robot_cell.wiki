@@ -44,6 +44,6 @@
 4. [Define quality assurance processes](Define-quality-assurance-processes)
 4. [Begin procurement of tooling](Begin-procurement-of-tooling)
 4. [Approved embodiment design](Approved-embodiment-design)
-4. [Twincat details](Twincat-details)
+4. [Kinematics](Kinematics)
 
 ### [Bill of Materials](Bill-of-Materials)
