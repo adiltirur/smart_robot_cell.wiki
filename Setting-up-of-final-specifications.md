@@ -42,7 +42,8 @@ Width  = 0.7 meters
 ### Model
 ABB IRB 1410
 
-![1410 reachability](https://cloud.githubusercontent.com/assets/23011162/19916467/2a80957e-a0e0-11e6-9b26-71d3f4178720.jpg)
+![preview](https://cloud.githubusercontent.com/assets/23011162/20637414/6401e75a-b3ad-11e6-88a9-5b98939a8046.jpg)
+
 
 ### End Effector
 
