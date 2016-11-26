@@ -1,132 +1,133 @@
 ## At system level(overall system):
 
-1)Mechanical : Robot system, Conveyor system
+1. Mechanical : Robot system, Conveyor system
 
-2)Electrical : Bosch PLC, Vision system
+2. Electrical : Bosch indraworks Drive System, Vision system
 
-3)Software : TwinCAT,ABB robot studio
+3. Software : TwinCAT, ABB robot studio,Tensorflow ,python
 
 
 
 ## At subsystem level:
            
-1.Mechanical : 
+1. Mechanical : 
  		
- 1.Robot system :
+ **Robot system**
 
-  A).Motor :
+  * Motor :
   
-  actuates the links of a robot system.
+      actuates the links of a robot system.
 
-  B).Control : 
+  * Control : 
 
-  controlling the working of the robot system.
+      controlling the working of the robot system.
 
-  C).Recognition :
+  * Recognition :
 
-  recognition of loaded part on the conveyor belt.
+      recognition of loaded part on the conveyor belt.
 
-  D).Conveyor system :
+  * Conveyor system :
 
-  arranging and sorting of the part is done on the conveyor.
+      arranging and sorting of the part is done on the conveyor.
 		
-2.Electrical :
+2. Electrical :
 	
- 1.Bosch PLC:
+  **Bosch Drive System**
 
-  A).CPU :
+  * IPC 
 
-  will scan the logic every 10 sec and will work according to the Logic
+      will scan the logic every 10 sec and will work according to the Logic
 
-  B).Rack 
+  * Rack 
 
-  C).Input assembly
+  * Input assembly
 
-  D).Output assembly 
+  * Output assembly 
 
-  F).Power supply :
+  * Power supply 
 
-  power input.
+    power input
 
  
- 2).Vision system:
+ **Vision system**
 
-  A).Camera :
+  * Camera :
 
-  detecting the part and inspecting part.
+      detecting the part and inspecting part.
 
-  B).Lenses : 
+  * Lenses : 
 
   used to focus the object/part.
 
-  C).Cables : 
+  * Cables : 
 
   for feedback.
 
- 3.Software :
+ **Software**
 
-  1.TwinCAT : 
+     * TwinCAT : 
 
-  programming delta and conveyor system
+        Programming delta and conveyor system and acts as soft PLC
 
-  2.ABB robot studio : 
+    * ABB robot studio : 
 
-  programming the ABB serial robot.
+        Programming the ABB serial robot.
  
-  3.SolidWorks :
+    * SolidWorks :
 
-  Design and modeling.
+       Design and modeling.
 
 ## At Component level :
 
-1.Mechanical :
+1. Mechanical :
 
-   1.Manipulator :
+   * Manipulator :
 
-   moving  the links as defined in the input  program.it checks the program at every interval of time and works according      to the program
+      Moving  the links as defined in the input  program.it checks the program at every interval of time and works according      to the program
 
-   2.Actuator :
+   * Actuator :
 
-   actuation of the links
+        Actuation of the links
 
-   3.Multi purpose end effector : 
+   * Multi purpose end effector : 
 
-   for picking and placing the object as well as for drilling the hole in the part
+         For picking and placing the object as well as for drilling the hole in the part
 
-   4.Long continuous belt :
+   * Long continuous belt :
 
-   platform for the arranging and moving the parts
+         Platform for the arranging and moving the parts
 
-   5.Rollers held by plane :
+   * Rollers held by plane :
 
-   assembling the conveyor system
+         Assembling the conveyor system
 
-   6.Pulley coupled to gears and motor:  
-   For mounting the motor on the conveyor system
+   * Pulley coupled to gears and motor:  
+   
+        For mounting the motor on the conveyor system
 
 
 
 		     
-2.Electrical : 
+2. Electrical : 
 
-   1.CPU : 
+   * IPC : 
 
-   working according to the input logic
+        Working according to the input logic
 
-   2.Rack
+   * Rack
  
-   3.Input assembly
+   * Input assembly
 
-   4.Output assembly
+   * Output assembly
 
      
 
 
-3.Software :
+3. Software :
 
-   1.Delta operations using TwinCAT
+   * Delta operations using TwinCAT
 
-   2.ABB serial robot operation using robot studio 
+   * ABB serial robot operation using robot studio 
 
 		
      
