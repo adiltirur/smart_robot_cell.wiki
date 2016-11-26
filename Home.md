@@ -44,5 +44,4 @@
 4. [Kinematics](Kinematics)
 4. [Drive Parameters](Drive-Parameters)
 4. [Motion Control Architectures](Motion-Control-Architectures)
-
-### [Bill of Materials](Bill-of-Materials)
+4. [Software Architectures Process Flow](Software-Architectures-Process-Flow)
