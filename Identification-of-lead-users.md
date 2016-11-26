@@ -1,6 +1,6 @@
 ## Identification of lead Users
 
-* Automated manufacturing units.	
+* Automated manufacturing units.
 * Collaborative production units.
 * Industrial automation companies.
 * Robotic companies.
