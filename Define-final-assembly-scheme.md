@@ -1,4 +1,5 @@
-![schema1](https://cloud.githubusercontent.com/assets/23011556/20637814/d40501da-b3b8-11e6-95fe-6e7495f574dd.png)
+![schema2](https://cloud.githubusercontent.com/assets/23011556/20637937/e72a7480-b3bc-11e6-9f02-73d0914716df.png)
+
 
 
 ## Main wiring Layout
