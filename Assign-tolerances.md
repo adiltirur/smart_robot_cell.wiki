@@ -21,7 +21,9 @@ In this type of fit, the size limits for the mating parts are so selected that e
 clearance or interference may occur depending upon the actual size of the mating parts. It may
 be noted that in a transition fit, the tolerance zones of hole and shaft overlap. The transition fits
 may be force fit, tight fit and push fit
-###Types of Tolerances:
+
+### Types of Tolerances:
+
 Basic Size, it is the exact theoretical size from which the limits are established through the
 applications of allowances and tolerances. Lower deviation, the difference between the minimum
 possible component size and basic size. Upper deviation, the difference between the maximum
