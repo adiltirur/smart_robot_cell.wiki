@@ -11,7 +11,7 @@
 
 ### Phase 2: Concept development
 2. [Customer needs](Customer-needs)
-2. [Identification of lead users](Identification-of-lead users)
+2. [Identification of lead users](Identification-of-lead-users)
 2. [Identification of competitive product ](Identification-of-competitive-product)
 2. [Target specifications](Target-specifications)
 2. [Investigation of feasibility of product concepts](Investigation-of-feasibility-of-product-concepts)
